@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lean 4 Game Auto-Save</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Lean 4 Game Auto-Save</h1>
+      <label class="switch" title="Enable or disable automatic saving">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="status-card">
+      <div class="status-row">
+        <span class="label">Last Saved</span>
+        <span id="lastSaved" class="value">Never</span>
+      </div>
+      <div class="status-row">
+        <span class="label">Detected Games</span>
+        <span id="detectedGames" class="value">Checking...</span>
+      </div>
+      <div id="statusMessage" class="status-message hidden"></div>
+    </section>
+
+    <section class="settings">
+      <div class="field">
+        <label for="folderName">Downloads Subfolder</label>
+        <input type="text" id="folderName" placeholder="lean4game-autosave" />
+      </div>
+
+      <div class="field">
+        <label for="debounceSeconds">Save Delay (seconds)</label>
+        <input type="number" id="debounceSeconds" min="1" max="300" step="1" />
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="savePerGameFiles" />
+        <span>Upload-ready JSON per game (<code>*-upload.json</code>)</span>
+      </label>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="saveFullBackup" />
+        <span>Full backup (<code>lean4game-full-backup.json</code>)</span>
+      </label>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="keepDailySnapshots" />
+        <span>Keep daily snapshots (<code>snapshots/YYYY-MM-DD.json</code>)</span>
+      </label>
+    </section>
+
+    <footer class="actions">
+      <button id="saveNowBtn" class="btn primary">Save Now</button>
+      <button id="openDownloadsBtn" class="btn secondary">Downloads</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
