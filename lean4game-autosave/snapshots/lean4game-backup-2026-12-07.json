@@ -1,0 +1,97 @@
+{
+  "savedAt": "2026-12-08T06:10:39.630Z",
+  "sourceUrl": "https://adam.math.hhu.de/g/leanprover-community/nng4/tutorial/7",
+  "game_progress": {
+    "games": {
+      "g/leanprover-community/nng4": {
+        "inventory": [
+          "rfl",
+          "nth_rewrite",
+          "repeat",
+          "rw",
+          "MyNat.four_eq_succ_three",
+          "MyNat.one_eq_succ_zero",
+          "MyNat.three_eq_succ_two",
+          "MyNat.two_eq_succ_one",
+          "MyNat",
+          "MyNat.add_zero",
+          "Add"
+        ],
+        "difficulty": 2,
+        "readIntro": false,
+        "data": {
+          "Tutorial": {
+            "1": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rfl"
+              ]
+            },
+            "2": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rw [h]",
+                "rfl"
+              ]
+            },
+            "3": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rw [two_eq_succ_one]",
+                "rw [one_eq_succ_zero]",
+                "rfl"
+              ]
+            },
+            "4": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rw [← one_eq_succ_zero]",
+                "rw [← two_eq_succ_one]",
+                "rfl"
+              ]
+            },
+            "5": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rw [add_zero]",
+                "rw [add_zero]",
+                "rfl"
+              ]
+            },
+            "6": {
+              "selections": [],
+              "completed": true,
+              "help": [],
+              "proof": [
+                "rw [add_zero c]",
+                "rw [add_zero b]",
+                "rfl"
+              ]
+            },
+            "readIntro": true
+          }
+        }
+      },
+      "g/alexkontorovich/realanalysisgame": {
+        "inventory": [],
+        "difficulty": 2,
+        "readIntro": false,
+        "data": {
+          "RealAnalysisStory": {
+            "readIntro": true
+          }
+        }
+      }
+    }
+  }
+}

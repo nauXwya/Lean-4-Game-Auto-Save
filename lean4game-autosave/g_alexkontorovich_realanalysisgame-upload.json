@@ -1,0 +1,10 @@
+{
+  "inventory": [],
+  "difficulty": 2,
+  "readIntro": false,
+  "data": {
+    "RealAnalysisStory": {
+      "readIntro": true
+    }
+  }
+}
